@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" class="scrollbar-hide">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ADDIS FITOUT | Architecture AI Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        display: ['Space Grotesk', 'sans-serif'],
+                        script: ['Great Vibes', 'cursive'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Global Reset for Mobile Experience */
+        html, body {
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .brand-text {
+            font-family: 'Inter', sans-serif;
+            font-weight: 900;
+            letter-spacing: -0.02em;
+            text-transform: uppercase;
+        }
+        
+        .brand-fitout {
+            color: #FBBF24;
+        }
+
+        /* Comprehensive Scrollbar Removal Utility */
+        /* Targets Webkit (Chrome, Safari, Edge), Firefox, and IE/Legacy Edge */
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none !important;
+            width: 0 !important;
+            height: 0 !important;
+        }
+        
+        .scrollbar-hide {
+            -ms-overflow-style: none !important; /* IE and Edge */
+            scrollbar-width: none !important; /* Firefox */
+        }
+
+        /* Apply globally to root elements for seamless mobile full-screen */
+        html.scrollbar-hide, 
+        body.scrollbar-hide,
+        #root.scrollbar-hide {
+            scrollbar-width: none !important;
+        }
+
+        /* Ensure touch scrolling is smooth but the bar remains invisible */
+        .scroll-smooth {
+            scroll-behavior: smooth;
+        }
+
+        /* Prevent elastic bounce on mobile if needed, though usually kept for UX */
+        /* .overscroll-none { overscroll-behavior: none; } */
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0",
+    "recharts": "https://esm.sh/recharts@^3.7.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-slate-50 dark:bg-black text-slate-900 dark:text-slate-100 transition-colors duration-300 scrollbar-hide">
+    <div id="root" class="scrollbar-hide h-full w-full"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

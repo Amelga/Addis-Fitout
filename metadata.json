@@ -1,0 +1,8 @@
+{
+  "name": "ADDIS FITOUT - Architecture AI Assistant",
+  "description": "High-contrast enterprise-grade platform for Addis Fitout & Interior Decoration LLC, featuring AI-powered design generation, 3D visualization, and BoQ automation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
